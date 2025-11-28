@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antonio Mardones | Portfolio</title>
+    <!-- Fav Icon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="manifest" href="images/site.webmanifest">
+    <link rel="shortcut icon" href="images/favicon.ico">
+    <!-- Fuentes Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;600&family=Orbitron:wght@400;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Iconos FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Librería AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="scanlines"></div>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="logo">AM<span class="neon-text">_DEV</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Perfil</a></li>
+            <li><a href="#skills">Stack</a></li>
+            <li><a href="#projects">Exp. & Proyectos</a></li>
+            <li><a href="#contact" class="btn-glitch">Contacto</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content" data-aos="fade-up">
+            <p class="greeting">
+                print("Hola Mundo!")
+            </p>
+            <h1 class="glitch-name" data-text="ANTONIO MARDONES">ANTONIO MARDONES</h1>
+            <h2 class="typing-effect">Ingeniero de Software <span class="cursor">|</span></h2>
+            <div class="hero-btns">
+                <a href="#projects" class="btn-cyber">Ver Experiencia</a>
+                <a href="AMS-CV-2025.pdf" download="CV_Antonio_Mardones.pdf" target="_blank"
+                    class="btn-cyber-outline">Descargar CV</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Sobre Mí -->
+    <section id="about" class="section-pad">
+        <div class="container" data-aos="fade-right">
+            <h2 class="section-title">01. <span class="neon-text">PERFIL_</span></h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        Ingeniero en Ejecución y Computación Informática con <strong class="neon-text">4 años de
+                            experiencia</strong> en desarrollo de software.
+                    </p>
+                    <br>
+                    <p>
+                        Me especializo en crear soluciones eficientes utilizando metodologías ágiles como <strong>Scrum
+                            y Kanban</strong>. He liderado proyectos completos como CEO de <em>DevArena</em> y
+                        optimizado procesos financieros en la <em>Bolsa de Comercio de Santiago</em>.
+                    </p>
+                    <br>
+                    <p>
+                        Mi enfoque: Compromiso, flexibilidad y código limpio priorizando siempre la entrega de valor.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>XP</h3>
+                        <p>+4 Años</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Rol</h3>
+                        <p>Full Stack</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Focus</h3>
+                        <p>Backend & Web</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="skills" class="section-pad">
+        <div class="container" data-aos="fade-left">
+            <h2 class="section-title">02. <span class="neon-text">STACK_TECNOLÓGICO_</span></h2>
+
+            <h3 style="margin-bottom: 20px; color: #888;">// Lenguajes & Frameworks</h3>
+            <div class="skills-grid" style="margin-bottom: 40px;">
+                <div class="skill-card"><i class="fab fa-java"></i> <span>Java / Spring Boot</span></div>
+                <div class="skill-card"><i class="fab fa-python"></i> <span>Python / Django</span></div>
+                <div class="skill-card"><i class="fab fa-php"></i> <span>PHP / Laravel</span></div>
+                <div class="skill-card"><i class="fab fa-js"></i> <span>JavaScript</span></div>
+                <div class="skill-card"><i class="fas fa-database"></i> <span>SQL / PL/SQL</span></div>
+            </div>
+
+            <h3 style="margin-bottom: 20px; color: #888;">// Herramientas & Front</h3>
+            <div class="skills-grid">
+                <div class="skill-card"><i class="fab fa-angular"></i> <span>Angular</span></div>
+                <div class="skill-card"><i class="fab fa-bootstrap"></i> <span>Tailwind / Bootstrap</span></div>
+                <div class="skill-card"><i class="fab fa-docker"></i> <span>Ubuntu Server</span></div>
+                <div class="skill-card"><i class="fab fa-git-alt"></i> <span>Git</span></div>
+                <div class="skill-card"><i class="fas fa-server"></i> <span>Redis</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiencia y Proyectos -->
+    <section id="projects" class="section-pad">
+        <div class="container">
+            <h2 class="section-title" data-aos="zoom-in">03. <span class="neon-text">MISIONES_COMPLETADAS_</span></h2>
+            <div class="projects-grid">
+
+                <!-- Proyecto 1: Grupo Giorgio -->
+                <div class="project-card" data-aos="flip-up">
+                    <div class="card-image">
+                        <img src="images/giorgio.webp" alt="DevArena Preview"
+                            style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="card-content">
+                        <h3>Ing. Software | Grupo Giorgio</h3>
+                        <p>Desarrollo de aplicaciones web para las empresas Grupo Giorgio.</p>
+                        <div class="tags">
+                            <span>PHP</span><span>Laravel</span><span>PostgreSQL</span><span>Js</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://www.libreriagiorgio.cl/" target="_blank"><i
+                                    class="fas fa-external-link-alt"></i>
+                                Más información</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 2: DevArena -->
+                <div class="project-card" data-aos="flip-up">
+                    <div class="card-image">
+                        <img src="images/devarena.webp" alt="DevArena Preview"
+                            style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="card-content">
+                        <h3>CEO & FullStack | DevArena</h3>
+                        <p>Plataforma educativa para pruebas técnicas. Backend Django, pagos con MercadoPago y
+                            despliegue en Ubuntu.</p>
+                        <div class="tags">
+                            <span>Python</span><span>Django</span><span>PostgreSQL</span><span>Redis</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://devarena.online" target="_blank"><i class="fas fa-external-link-alt"></i>
+                                Visitar Web</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 3: Bolsa de Comercio -->
+                <div class="project-card" data-aos="flip-up" data-aos-delay="100">
+                    <div class="card-image">
+                        <img src="images/optimus.webp" alt="Bolsa de Comercio Preview"
+                            style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="card-content">
+                        <h3>Ing. Software | Bolsa de Comercio</h3>
+                        <p>Desarrollo de arquitecturas escalables para procesos financieros. Metodología Scrum.</p>
+                        <div class="tags">
+                            <span>Java</span><span>Spring Boot</span><span>Angular</span>
+                        </div>
+                        <div class="card-links">
+                            <span style="color: #666; font-size: 0.8rem;">// Proyecto Corporativo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 4: Sistema Inventario -->
+                <div class="project-card" data-aos="flip-up" data-aos-delay="200">
+                    <div class="card-image">
+                        <img src="images/inventarioQR.webp" alt="Inventario Preview"
+                            style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="card-content">
+                        <h3>Jefe Desarrollo | CM Maderera</h3>
+                        <p>Sistema de control de inventario basado en códigos QR y API REST para optimizar stock.</p>
+                        <div class="tags">
+                            <span>PHP</span><span>JS</span><span>Ajax</span><span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 5: A-SURE TRIM -->
+                <div class="project-card" data-aos="flip-up" data-aos-delay="300">
+                    <div class="card-image">
+                        <img src="images/cmmaderera.webp" alt="A-SURE TRIM Preview"
+                            style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="card-content">
+                        <h3>Web Developer | A-SURE</h3>
+                        <p>Web corporativa con traducción inglés-español y formularios de contacto.</p>
+                        <div class="tags">
+                            <span>PHP</span><span>Tailwind CSS</span><span>HTML5</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://asuretrim.com"><i class="fas fa-external-link-alt"></i> Ver Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 6: Poder Judicial Chileno -->
+                <div class="project-card" data-aos="flip-up" data-aos-delay="200">
+                    <div class="card-image">
+                        <img src="images/poderjudicial.webp" alt="Inventario Preview"
+                            style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="card-content">
+                        <h3>Web Developer | Poder Judicial Chileno</h3>
+                        <p>Desarrollo de aplicaciones escables para procesos judiciales.</p>
+                        <div class="tags">
+                            <span>Java</span><span>Spring Boot</span><span>Angular</span><span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contact" class="section-pad">
+        <div class="container" data-aos="fade-up">
+            <h2 class="section-title">04. <span class="neon-text">ESTABLECER_ENLACE_</span></h2>
+            <div class="contact-box">
+                <p>Estoy disponible para nuevos desafíos en desarrollo de software.</p>
+                <br>
+                <div style="margin-bottom: 20px;">
+                    <p><i class="fas fa-envelope neon-text"></i> antonio.mardones98@hotmail.com</p>
+                    <p><i class="fas fa-map-marker-alt neon-text"></i> Chile - VIII Región</p>
+                </div>
+
+                <a href="mailto:antonio.mardones98@hotmail.com" class="btn-cyber">Enviar Correo</a>
+
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/antonio-mardones-san-mart%C3%ADn-147a441a3/" target="_blank"><i
+                            class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/antoniomardoness98" target="_blank"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>SYSTEM STATUS: ONLINE | Antonio Mardones © 2024</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
